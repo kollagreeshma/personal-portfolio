@@ -1,35 +1,62 @@
-import { Github, Linkedin } from "lucide-react";
+/*
+import { useState } from "react";
 import { Link } from "react-router-dom";
-
+import {
+  Linkedin,
+  Github,
+  Instagram,
+  Mail,
+  Menu,
+  X,
+} from "lucide-react";
 import "./Navbar.css";
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <nav className="navbar">
-      <Link to="/" className="nav-logo">
-        MyPortfolio.
+      <Link to="/" className="navbar-logo" onClick={closeMenu}>
+        GS
       </Link>
 
-      <div className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/about">About</Link>
-        <Link to="/skills">Skills</Link>
-        <Link to="/experience">Experience</Link>
-        <Link to="/projects">Projects</Link>
-        <Link to="/certifications">Certifications</Link>
-        <Link to="/contact">Contact</Link>
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Toggle menu"
+      >
+        {menuOpen ? <X /> : <Menu />}
+      </button>
+
+      <div className={`navbar-links ${menuOpen ? "active" : ""}`}>
+        <Link to="/" onClick={closeMenu}>Home</Link>
+        <Link to="/about" onClick={closeMenu}>About</Link>
+        <Link to="/#technologies" onClick={closeMenu}>Technologies</Link>
+        <Link to="/experience" onClick={closeMenu}>Experience</Link>
+        <Link to="/projects" onClick={closeMenu}>Projects</Link>
+        <Link to="/certifications" onClick={closeMenu}>Certifications</Link>
+        <Link to="/contact" onClick={closeMenu}>Contact</Link>
       </div>
 
-      <div className="nav-socials">
-        <a href="https://github.com/" target="_blank" rel="noreferrer">
-          <Github size={20} />
+      <div className="navbar-socials">
+        <a href="https://linkedin.com/" aria-label="LinkedIn">
+          <Linkedin />
         </a>
-
-        <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
-          <Linkedin size={20} />
+        <a href="https://github.com/" aria-label="GitHub">
+          <Github />
+        </a>
+        <a href="https://instagram.com/" aria-label="Instagram">
+          <Instagram />
+        </a>
+        <a href="mailto:your-email@example.com" aria-label="Email">
+          <Mail />
         </a>
       </div>
     </nav>
   );
 }
+
 export default Navbar;
+*/

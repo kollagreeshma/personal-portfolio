@@ -1,123 +1,60 @@
 import "./Projects.css";
+import projectImage from "../assets/project-image.webp";
 
 const projects = [
   {
-    number: "01",
     title: "Online Clinic System",
-    category: "Full Stack Web Application",
     description:
-      "A clinic management application designed to manage patient records, doctor information, appointments, and clinic workflows.",
-    technologies: [
-      "Java",
-      "Spring Boot",
-      "Hibernate",
-      "MySQL",
-      "React",
-      "REST API",
-    ],
-    features: [
-      "Patient record management",
-      "Doctor details management",
-      "Appointment management",
-      "MySQL database integration",
-    ],
+      "A web-based clinic management application designed to manage patient information, appointments, and healthcare services.",
+    technologies: ["Java", "Spring Boot", "MySQL", "React"],
   },
   {
-    number: "02",
     title: "Weather Application",
-    category: "Web Application",
     description:
-      "A weather application that allows users to search for a city and view its current weather information.",
-    technologies: ["HTML", "CSS", "JavaScript", "Weather API"],
-    features: [
-      "Search weather by city name",
-      "Display temperature and weather conditions",
-      "Show humidity and wind speed",
-      "Simple and user-friendly interface",
-    ],
-    link: "https://kollagreeshma.github.io/Hosting/",
+      "A weather application that displays weather information through a simple and user-friendly interface.",
+    technologies: ["HTML", "CSS", "JavaScript"],
   },
   {
-    number: "03",
     title: "Job Portal",
-    category: "Full Stack Web Application",
     description:
-      "A job portal concept designed to connect job seekers with recruiters and make job searching and recruitment easier.",
+      "A job portal application that connects job seekers and recruiters through an interactive web platform.",
     technologies: ["React", "Java", "Spring Boot", "MySQL"],
-    features: [
-      "Job listing and search",
-      "Job seeker registration",
-      "Recruiter job posting",
-      "Job application management",
-    ],
   },
-
   {
-    number: "04",
     title: "AI Story Generator",
-    category: "AI-Powered Application",
     description:
-      "An AI-powered story generation application built using Streamlit, LangChain, and Groq. It generates creative stories based on user-selected preferences.",
-    technologies: ["Python", "Streamlit", "LangChain", "Groq", "Generative AI"],
-    features: [
-      "Customizable story language",
-      "Multiple tones and story categories",
-      "Adjustable creativity level",
-      "Audience selection",
-      "Customizable story length",
-    ],
-    link: "https://ai-story-generator-greeshma.streamlit.app/",
+      "An AI-powered application that generates creative stories using language models.",
+    technologies: ["Python", "Streamlit", "LangChain"],
   },
 ];
 
 function Projects() {
   return (
-    <section className="projects-section">
-      <h1>My Projects</h1>
-      <p className="projects-subtitle">
-        Turning ideas into meaningful digital experiences
-      </p>
+    <section className="projects-section" id="projects">
+      <h2 className="projects-heading">Projects</h2>
 
-      <div className="projects-grid">
+      <div className="projects-container">
         {projects.map((project) => (
-          <div className="project-card" key={project.number}>
-            <div className="project-top">
-              <span className="project-number">{project.number}</span>
-              <span className="project-category">{project.category}</span>
+          <article className="project-card" key={project.title}>
+            {/* Project Image */}
+            <div className="project-preview">
+              <img src={projectImage} alt={`${project.title} preview`} />
             </div>
+            <div className="project-content">
+              <h3>{project.title}</h3>
 
-            <h2>{project.title}</h2>
-            <p className="project-description">{project.description}</p>
+              <p>{project.description}</p>
 
-            <h3>Technologies</h3>
-            <div className="tech-tags">
-              {project.technologies.map((tech) => (
-                <span key={tech}>{tech}</span>
-              ))}
+              <div className="project-technologies">
+                {project.technologies.map((tech) => (
+                  <span key={tech}>{tech}</span>
+                ))}
+              </div>
             </div>
-
-            <h3>Key Features</h3>
-            <ul>
-              {project.features.map((feature) => (
-                <li key={feature}>{feature}</li>
-              ))}
-            </ul>
-
-            {project.link && (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noreferrer"
-                className="project-link"
-              >
-                View Live Project ↗
-              </a>
-            )}
-          </div>
+          </article>
         ))}
       </div>
     </section>
   );
 }
-
 export default Projects;
