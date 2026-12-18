@@ -1,5 +1,3 @@
-
-/* Projects Section */
 .projects-section {
   width: 100%;
   background: #050505;
@@ -21,8 +19,6 @@
   max-width: 1150px;
   margin: auto;
 }
-
-/* Project Card */
 .project-card {
   display: grid;
   grid-template-columns: 250px minmax(0, 1fr);
@@ -41,8 +37,6 @@
   border-color: #8b5cf6;
   box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
 }
-
-/* Project Image */
 .project-preview {
   width: 100%;
   height: 200px;
@@ -64,8 +58,6 @@
 .project-card:hover .project-preview img {
   transform: scale(1.05);
 }
-
-/* Project Content */
 .project-content {
   min-width: 0;
   padding: 15px 10px;
@@ -89,8 +81,6 @@
   line-height: 1.7;
   margin: 0 0 18px;
 }
-
-/* Technology Tags */
 .project-technologies {
   display: flex;
   flex-wrap: wrap;
@@ -114,8 +104,6 @@
   color: white;
   transform: translateY(-3px);
 }
-
-/* Tablet and Mobile */
 @media (max-width: 750px) {
   .projects-section {
     padding: 55px 6%;
@@ -150,8 +138,6 @@
     font-size: 14px;
   }
 }
-
-/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
   .projects-section,
   .project-card,

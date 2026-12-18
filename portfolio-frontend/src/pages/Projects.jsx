@@ -68,8 +68,6 @@ function Projects() {
             >
               <img src={project.image} alt={`${project.title} preview`} />
             </motion.div>
-
-            {/* Project details slide from right */}
             <motion.div
               className="project-content"
               initial={{ opacity: 0, x: 100 }}

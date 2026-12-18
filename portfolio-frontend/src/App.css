@@ -1,4 +1,4 @@
-/* Shared dark theme for the remaining routed pages. */
+
 :root { color-scheme: dark; }
 .about-section, .experience-section, .certifications-section, .contact-section {
   background: #050505 !important;
@@ -15,7 +15,6 @@
 .certifications-section h1, .certificate-result,
 .contact-heading h1, .contact-info h2, .contact-form h2,
 .contact-detail svg, .contact-form label { color: #dedede !important; }
-/* Global dark color scheme */
 :root {
   color-scheme: dark;
 }
