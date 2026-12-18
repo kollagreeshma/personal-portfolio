@@ -16,9 +16,6 @@ I am a passionate Full Stack Developer who enjoys building modern, responsive, a
 - JavaScript
 - HTML5
 - CSS3
-- Java
-- Spring Boot
-- MySQL
 - Framer Motion
 - Lucide React
 - React Icons
