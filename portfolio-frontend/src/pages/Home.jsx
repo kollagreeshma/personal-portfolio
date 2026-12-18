@@ -11,11 +11,14 @@ function Home() {
         </a>
 
         <div className="hero-socials">
-          <a href="YOUR_LINKEDIN_URL" aria-label="LinkedIn">
+          <a
+            href="https://www.linkedin.com/in/kolla-greeshma-sree"
+            aria-label="LinkedIn"
+          >
             <Linkedin />
           </a>
 
-          <a href="YOUR_GITHUB_URL" aria-label="GitHub">
+          <a href="https://github.com/kollagreeshma" aria-label="GitHub">
             <Github />
           </a>
 
@@ -23,7 +26,7 @@ function Home() {
             <Instagram />
           </a>
 
-          <a href="mailto:YOUR_EMAIL">
+          <a href="mailto:greeshmasree8121@gmail.com">
             <Mail />
           </a>
         </div>

@@ -6,7 +6,6 @@
   color: #fff;
   padding: 75px 9%;
   box-sizing: border-box;
-  animation: fadeInUp 0.8s ease both;
 }
 
 .projects-heading {
@@ -35,13 +34,10 @@
   border-radius: 14px;
   background: #080808;
   overflow: hidden;
-  transition: transform 0.4s ease,
-              box-shadow 0.4s ease,
-              border-color 0.4s ease;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-6px);
   border-color: #8b5cf6;
   box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
 }
@@ -66,7 +62,7 @@
 }
 
 .project-card:hover .project-preview img {
-  transform: scale(1.07);
+  transform: scale(1.05);
 }
 
 /* Project Content */
@@ -117,19 +113,6 @@
   border-color: #8b5cf6;
   color: white;
   transform: translateY(-3px);
-}
-
-/* Fade Animation */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 /* Tablet and Mobile */

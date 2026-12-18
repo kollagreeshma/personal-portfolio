@@ -1,3 +1,5 @@
+
+/* Hero Section */
 .hero-section {
   min-height: 100vh;
   width: 100%;
@@ -78,10 +80,10 @@
 }
 
 .hero-section .hero-content h1 {
-  font-size: clamp(3.5rem, 7vw, 7rem);
+  font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -4px;
+  line-height: 1.1;
+  letter-spacing: -2px;
   margin: 0 0 12px;
   color: #fff;
 }
@@ -191,11 +193,7 @@
   }
 
   .hero-section .hero-content h1 {
-    letter-spacing: -2px;
-  }
-
-  .hero-section .hero-content p {
-    font-size: 16px;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
   }
 }
 
@@ -234,7 +232,8 @@
   }
 
   .hero-section .hero-content h1 {
-    font-size: clamp(3rem, 12vw, 4.5rem);
+    font-size: clamp(2rem, 6vw, 3rem);
+    letter-spacing: -1px;
   }
 
   .hero-section .hero-content h2 {
@@ -264,7 +263,7 @@
 /* Small Mobile */
 @media (max-width: 400px) {
   .hero-section .hero-content h1 {
-    font-size: 2.8rem;
+    font-size: 2.3rem;
   }
 
   .hero-section .hero-image-container {
@@ -275,6 +274,8 @@
     gap: 10px;
   }
 }
+
+/* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   .hero-section .hero-header,
   .hero-section .hero-content,
